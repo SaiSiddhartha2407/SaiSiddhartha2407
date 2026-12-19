@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Sai Siddhartha 👋
 
-<!--
-**SaiSiddhartha2407/SaiSiddhartha2407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Student
 
-Here are some ideas to get you started:
+Interested in **VLSI Design, Embedded Systems and IoT**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 B.Tech student in Electronics and Communication Engineering
+- 💻 Exploring RTL Design and Digital Electronics
+- 🔌 Interested in Embedded Systems and IoT Development
+- 🚀 Learning through hands-on engineering projects
+
+## 🎯 Areas of Interest
+
+- RTL Design and Digital Electronics
+- FPGA Design
+- Embedded Systems
+- Microcontrollers
+- Internet of Things (IoT)
+- Hardware-Software Integration
+
+## 🛠️ Technical Skills & Tools
+
+**VLSI Design**
+- Verilog HDL
+- Xilinx Vivado
+- ModelSim
+
+**Embedded Systems & IoT**
+- ESP32
+- ESP8266
+- Sensors and Microcontrollers
+
+**Programming Languages**
+- c
+- python
+
+## 📂 Projects
+
+**VLSI**
+- 4-bit ALU using Verilog HDL
+
+**Embedded Systems & IoT**
+- Smart Plant Watering System
+- Fault-Tolerant Embedded System
+
+## 📫 Connect With Me
+
+- LinkedIn: Coming soon
