@@ -33,7 +33,7 @@ Interested in **VLSI Design, Embedded Systems and IoT**.
 - Sensors and Microcontrollers
 
 **Programming Languages**
-- c
+- c/c++
 - python
 
 ## 📂 Projects
