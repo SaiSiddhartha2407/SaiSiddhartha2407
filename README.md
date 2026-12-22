@@ -42,8 +42,8 @@ Interested in **VLSI Design, Embedded Systems and IoT**.
 - 4-bit ALU using Verilog HDL
 
 **Embedded Systems & IoT**
-- Smart Plant Watering System
-- Fault-Tolerant Embedded System
+- Smart irrigation
+- Fault-Tolerant System
 
 ## 📫 Connect With Me
 
