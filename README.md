@@ -43,8 +43,8 @@ Interested in **VLSI Design, Embedded Systems and IoT**.
 
 **Embedded Systems & IoT**
 - Smart irrigation
-- Fault-Tolerant System
+- Fault-Tolerance System
 
 ## 📫 Connect With Me
 
-- LinkedIn: Coming soon
+- LinkedIn: https://www.linkedin.com/in/sai-siddhartha-gangiredla-093741424
